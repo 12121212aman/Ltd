@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-navy: #0F172A;
+  --color-brand-orange: #F97316;
+  --color-brand-orange-dark: #EA580C;
+  --color-brand-green: #16A34A;
+  --color-brand-slate: #F8FAFC;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans text-gray-600 bg-brand-slate;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-brand-navy font-bold tracking-tight;
+  }
+}
+
+.glass-nav {
+  @apply bg-white/80 backdrop-blur-xl border-b border-gray-100 shadow-sm;
+}
+
+.card-sleek {
+  @apply bg-white rounded-[32px] shadow-xl shadow-gray-200/50 border border-gray-100 transition-all duration-300;
+}
+
+.card-hover:hover {
+  @apply -translate-y-2 shadow-2xl;
+}
+
+.btn-sleek {
+  @apply px-8 py-4 rounded-xl font-bold transition-all duration-200 active:scale-95 text-center flex items-center justify-center gap-2;
+}
+
+.btn-primary {
+  @apply bg-brand-orange text-white hover:bg-brand-orange-dark shadow-lg shadow-orange-500/25;
+}
+
+.btn-secondary {
+  @apply bg-brand-green text-white hover:bg-green-700 shadow-lg shadow-green-500/25;
+}
+
+.btn-outline {
+  @apply bg-white text-brand-navy border border-gray-200 hover:border-brand-orange hover:text-brand-orange shadow-sm;
+}
